@@ -1,0 +1,1 @@
+{"event":"meeting.started","payload":{"account_id":"9sS_PB2yR827nmtssg9wgQ","object":{"duration":0,"start_time":"2024-04-16T05:03:07Z","timezone":"Asia/Singapore","topic":"Chun Siong Tan's Personal Meeting Room","id":"9898533313","type":4,"uuid":"JAgnZoTgQCisCYBXiLf9Aw==","host_id":"pJ8ZGkAEQsSL7xyRiaZSVA"}},"event_ts":1713243787741}
